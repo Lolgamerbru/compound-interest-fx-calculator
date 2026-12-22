@@ -1,0 +1,88 @@
+/* AI assistance (Gemini) was used to help structure and refine these CSS styles for CS50x Final Project. */
+
+/* Estilos generales de la página, aquí fue usado Gemini para identificar una font-family similar a la de NerdWallet o que se vea bien para una pagina financiera */
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+    background-color: #f4f7f6;
+    color: #1f2933;
+}
+
+/* Barra de navegación superior */
+.navbar {
+    background: linear-gradient(90deg, #0b6e4f 0%, #148f68 100%);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+}
+
+/* Tarjetas del formulario, resumen y tabla */
+.card {
+    border: none;
+    border-radius: 12px;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.card:hover {
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+/* Borde superior de color en las tarjetas de resultado */
+.card.border-success {
+    border-top: 4px solid #0b6e4f !important;
+    border-left: none !important;
+    border-right: none !important;
+    border-bottom: none !important;
+}
+
+.card.border-primary {
+    border-top: 4px solid #1d4ed8 !important;
+    border-left: none !important;
+    border-right: none !important;
+    border-bottom: none !important;
+}
+
+/* Botón principal */
+.btn-success {
+    background-color: #0b6e4f;
+    border-color: #0b6e4f;
+    font-weight: 600;
+    padding: 0.6rem 1rem;
+    border-radius: 8px;
+}
+
+.btn-success:hover {
+    background-color: #09583f;
+    border-color: #09583f;
+}
+
+/* Campos del formulario */
+.form-label {
+    font-weight: 600;
+    font-size: 0.88rem;
+    color: #3e4c59;
+}
+
+.form-control,
+.form-select {
+    border-radius: 8px;
+    border: 1px solid #cbd2d9;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #0b6e4f;
+    box-shadow: 0 0 0 0.2rem rgba(11, 110, 79, 0.15);
+}
+
+/* Tabla de crecimiento anual */
+.table thead th {
+    font-size: 0.82rem;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    color: #52606d;
+    border-bottom: 2px solid #d9e2ec;
+}
+
+.table tbody td {
+    font-size: 0.92rem;
+    padding-top: 0.55rem;
+    padding-bottom: 0.55rem;
+}
